@@ -1,0 +1,8 @@
+# 启用Jekyll主题（任选1个官方主题，复制即可）
+theme: jekyll-theme-minimal  # 极简风（推荐新手）
+# 可选替换主题：jekyll-theme-cayman（清爽蓝）、jekyll-theme-hacker（程序员黑）
+
+# 个人信息（自定义修改，对应课程要求）
+title: 我的个人主页
+description: 用GitHub Pages+Jekyll搭建的主页
+author: Tan Yixing
